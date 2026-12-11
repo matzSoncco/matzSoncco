@@ -25,8 +25,8 @@ El código es privado por ser un producto comercial. Si quieres ver cómo trabaj
 
 ## 📂 Proyectos públicos
 
-- **gestor**: aplicación en Vue para gestión
-- **consultaCEJ**: consulta de expedientes, con backend y frontend
+- [**arqui**](https://github.com/matzSoncco/arqui): pizarra en tiempo real para conferencias, con Node/Express, Vue 3 y Gun.js. Moderación con PIN, sesión firmada, bloqueo anti fuerza bruta y despliegue en Render.
+- [**Habit Tracker**](https://github.com/matzSoncco/1-ps-lab-project): app de seguimiento de hábitos con Vue 3, Vite y Chart.js, con vista semanal y pruebas unitarias en Vitest.
 
 ## 📫 Contacto
 
