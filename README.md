@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hola, soy Max 👋
 
-<!--
-**matzSoncco/matzSoncco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería de Sistemas (UNSA)** en Arequipa, Perú. Busco prácticas pre-profesionales en desarrollo de software.
 
-Here are some ideas to get you started:
+## 🚀 En qué trabajo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**KAJA (ILLARI)**: SaaS POS/ERP multi-tenant para pymes peruanas. Lo desarrollo con un equipo de 4 estudiantes y ya está en producción con su primer cliente.
+
+- Conciliación de pagos **Yape/Plin** con módulo de discrepancias y trazabilidad
+- Facturación electrónica **SUNAT** integrada con Lucode
+- Autenticación con Supabase Auth (JWT), PIN de trabajador, roles y sucursales
+- API en capas (Controllers / Services) con Django REST Framework y reglas de negocio transaccionales
+
+El código es privado por ser un producto comercial. Si quieres ver cómo trabajo, escríbeme.
+
+## 🛠️ Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django_REST-092E20?style=flat&logo=django&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## 📂 Proyectos públicos
+
+- **gestor**: aplicación en Vue para gestión
+- **consultaCEJ**: consulta de expedientes, con backend y frontend
+
+## 📫 Contacto
+
+- Correo: maxjuniorsmy@gmail.com
+- LinkedIn: linkedin.com/in/max-junior-soncco-mamani-a38470240
+- Inglés C1
